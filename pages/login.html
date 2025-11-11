@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Gestor PET</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <h2>Gestor <span>PET</span></h2>
+      <p>Faça login para acessar o sistema</p>
+
+      <form id="formLogin">
+        <div class="input-group">
+          <label for="usuario">Usuário</label>
+          <input type="text" id="usuario" placeholder="Digite seu usuário" required>
+        </div>
+        <div class="input-group">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="Digite sua senha" required>
+        </div>
+        <button type="submit">Entrar</button>
+      </form>
+
+      <a href="#" class="esqueci-senha">Esqueceu a senha?</a>
+    </div>
+  </div>
+
+  <script>
+    // Captura o formulário
+    const formLogin = document.getElementById('formLogin');
+
+    formLogin.addEventListener('submit', function (event) {
+      event.preventDefault(); // Evita o reload da página
+
+      const usuario = document.getElementById('usuario').value.trim();
+      const senha = document.getElementById('senha').value.trim();
+
+      // Validação simples
+      if (usuario === '' || senha === '') {
+        alert('Por favor, preencha todos os campos!');
+        return;
+      }
+
+      // Simulação de login bem-sucedido
+      if (usuario === 'admin' && senha === '1234') {
+        // Redireciona para o dashboard
+        window.location.href = 'index.html';
+      } else {
+        alert('Usuário ou senha incorretos!');
+      }
+    });
+  </script>
+</body>
+</html>

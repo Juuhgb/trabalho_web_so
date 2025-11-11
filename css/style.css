@@ -1,0 +1,144 @@
+/* ======== ESTILO GERAL ======== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7fb;
+  color: #2e3a59;
+  margin: 0;
+  padding: 0;
+}
+
+/* ======== NAVBAR SUPERIOR ======== */
+.navbar {
+  background-color: #1e88e5 !important; /* Azul moderno */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: #fff !important;
+}
+
+.navbar .btn {
+  border-radius: 8px;
+}
+
+.navbar .btn-outline-light:hover {
+  background-color: #64b5f6;
+  color: #fff;
+  border-color: #64b5f6;
+}
+
+/* ======== BARRA LATERAL ======== */
+#sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1e88e5 0%, #0d47a1 100%);
+  color: white;
+  padding-top: 1rem;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#sidebar h4 {
+  text-align: center;
+  padding: 1rem 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+#sidebar .nav-link {
+  color: #e3f2fd;
+  border-radius: 10px;
+  margin: 4px 10px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+#sidebar .nav-link:hover,
+#sidebar .nav-link.active {
+  background-color: #64b5f6;
+  color: #fff;
+  transform: translateX(4px);
+}
+
+/* ======== ÁREA PRINCIPAL ======== */
+#conteudo {
+  flex-grow: 1;
+  padding: 2rem;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(30, 136, 229, 0.15);
+}
+
+/* ======== BOTÕES ======== */
+.btn-primary {
+  background-color: #1e88e5;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+}
+
+.btn-pesquisar {
+  background-color: #1e88e5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.btn-pesquisar:hover {
+  background-color: #42a5f5;
+}
+
+/* ======== TABELAS ======== */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.table thead {
+  background-color: #64b5f6;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background-color: #e3f2fd;
+}
+
+/* ======== CAMPOS ======== */
+.form-control {
+  border-radius: 8px;
+  border-color: #bbdefb;
+}
+
+.form-control:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 5px rgba(30, 136, 229, 0.3);
+}
+
+/* ======== SCROLLBAR PERSONALIZADO ======== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #64b5f6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1e88e5;
+}

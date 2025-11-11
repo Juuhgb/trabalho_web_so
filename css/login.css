@@ -1,0 +1,111 @@
+/* Fundo com degradê azul */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1a73e8, #0066cc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container central */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Card de login */
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 40px 50px;
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Título */
+.login-card h2 {
+  margin: 0 0 10px;
+  color: #004c97;
+  font-size: 28px;
+}
+
+.login-card h2 span {
+  color: #1a73e8;
+}
+
+.login-card p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Campos */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #1a73e8;
+  outline: none;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  background-color: #1a73e8;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+button:hover {
+  background-color: #155fc2;
+}
+
+/* Link de esqueci senha */
+.esqueci-senha {
+  display: inline-block;
+  margin-top: 15px;
+  color: #1a73e8;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.esqueci-senha:hover {
+  color: #004c97;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

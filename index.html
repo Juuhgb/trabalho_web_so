@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor Pet - Dashboard</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVBAR SUPERIOR -->
+  <nav class="navbar navbar-expand-lg navbar-dark px-3">
+    <div class="container-fluid">
+      <div class="d-flex align-items-center">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" width="32" class="me-2" alt="Logo">
+        <span class="navbar-brand mb-0 h1">Gestor PET</span>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-between" id="navbarMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a href="#" class="nav-link active-link" data-page="dashboard"><i class="bi bi-speedometer2 me-1"></i>Início</a></li>
+          <li class="nav-item"><a href="#" class="nav-link" data-page="clientes"><i class="bi bi-people me-1"></i>Clientes</a></li>
+          <li class="nav-item"><a href="#" class="nav-link" data-page="produtos"><i class="bi bi-box-seam me-1"></i>Produtos</a></li>
+          <li class="nav-item"><a href="#" class="nav-link" data-page="servicos"><i class="bi bi-tools me-1"></i>Serviços</a></li>
+          <li class="nav-item"><a href="#" class="nav-link" data-page="vendas"><i class="bi bi-cart me-1"></i>Vendas</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center">
+          <span class="text-white me-3"><i class="bi bi-person-circle"></i> Minha Conta</span>
+          <button class="btn btn-outline-light btn-sm me-3">Sair</button>
+          <form class="d-flex">
+            <input class="form-control form-control-sm me-2" type="search" placeholder="Pesquisar...">
+            <button class="btn btn-warning btn-sm" type="submit"><i class="bi bi-search"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div id="main-content" class="container mt-4">
+    <!-- Dashboard padrão -->
+    <div id="dashboard" class="page-content">
+      <h4 class="mb-4">Dashboard</h4>
+
+      <div class="row g-3 mb-4">
+        <div class="col-md-2">
+          <div class="card text-white text-center bg-primary p-3">
+            <i class="bi bi-people fs-3"></i>
+            <p>Clientes</p>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <div class="card text-white text-center bg-success p-3">
+            <i class="bi bi-box-seam fs-3"></i>
+            <p>Produtos</p>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <div class="card text-white text-center bg-warning p-3">
+            <i class="bi bi-tools fs-3"></i>
+            <p>Serviços</p>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <div class="card text-white text-center bg-danger p-3">
+            <i class="bi bi-receipt-cutoff fs-3"></i>
+            <p>OS</p>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <div class="card text-white text-center bg-info p-3">
+            <i class="bi bi-cart fs-3"></i>
+            <p>Vendas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Outras páginas -->
+    <div id="clientes" class="page-content d-none">
+      <h4>Clientes</h4>
+      <p>Gerencie o cadastro de clientes aqui.</p>
+    </div>
+
+    <div id="produtos" class="page-content d-none">
+      <h4>Produtos</h4>
+      <p>Gerencie seu estoque de produtos.</p>
+    </div>
+
+    <div id="servicos" class="page-content d-none">
+      <h4>Serviços</h4>
+      <p>Adicione e controle serviços oferecidos.</p>
+    </div>
+
+    <div id="vendas" class="page-content d-none">
+      <h4>Vendas</h4>
+      <p>Visualize e acompanhe as vendas.</p>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script>
+    const links = document.querySelectorAll('.nav-link');
+    const pages = document.querySelectorAll('.page-content');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+
+        // Atualiza link ativo
+        links.forEach(l => l.classList.remove('active-link'));
+        link.classList.add('active-link');
+
+        // Mostra página correta
+        const page = link.getAttribute('data-page');
+        pages.forEach(p => p.classList.add('d-none'));
+        document.getElementById(page).classList.remove('d-none');
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
